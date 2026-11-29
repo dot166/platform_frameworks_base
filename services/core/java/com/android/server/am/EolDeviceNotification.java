@@ -34,7 +34,9 @@ class EolDeviceNotification {
 
         String text = "This device stopped receiving full security updates in " + eolDate
                 + " and isn't safe to use anymore regardless of OS choice. It's strongly " +
-                "recommended to replace it as soon as possible. Tap to see more info.";
+                "recommended to replace it as soon as possible, Upstream has designated this " +
+                "device as LTS (Long Term Support), I no longer support building for it, this " +
+                "release is the last release for this device. Tap to see more info from upstream.";
         b.setStyle(new Notification.BigTextStyle().bigText(text));
 
         var link = new Intent(Intent.ACTION_VIEW, Uri.parse("https://grapheneos.org/faq#supported-devices"));
